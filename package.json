@@ -10,6 +10,11 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "discord.js": "^14.25.1"
+    "@discordjs/core": "^2.4.0",
+    "@openrouter/ai-sdk-provider": "^1.5.4",
+    "@types/node": "^25.0.3",
+    "ai": "^6.0.7",
+    "discord.js": "^14.25.1",
+    "zod": "^4.3.5"
   }
 }
